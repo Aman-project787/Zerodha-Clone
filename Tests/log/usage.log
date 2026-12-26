@@ -1,0 +1,42 @@
+2026-12-26 19:39:08 - [32minfo[39m: Reading configs from c:\Users\aman\OneDrive\Desktop\Zerodha Clone\Tests\browserstack.yml
+2026-12-26 19:39:08 - [32minfo[39m: Log Directory has been set to c:\Users\aman\OneDrive\Desktop\Zerodha Clone\Tests\log
+2026-12-26 19:39:08 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe c:\Users\aman\OneDrive\Desktop\Zerodha Clone\Tests\node_modules\browserstack-node-sdk\src\bin\runner.js jest
+2026-12-26 19:39:08 - [32minfo[39m: SDK run started with id: 5e92acec-1cd8-402d-a8a4-b54fc64057cc
+2026-12-26 19:39:08 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-12-26 19:39:23 - [32minfo[39m: Local binary started successfully
+2026-12-26 19:39:23 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-12-26 19:39:26 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-12-26 19:39:26 - [32minfo[39m: Testhub started with id: njna1h95siixlimsmo2tfr4ljcsuclkmqadu6ovi
+2026-12-26 19:39:26 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-12-26 19:39:26 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-12-26 19:39:30 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-12-26 19:39:46 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-12-26 19:39:46 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-12-26 19:39:46 - [32minfo[39m: Visit https://automation.browserstack.com/builds/njna1h95siixlimsmo2tfr4ljcsuclkmqadu6ovi to view build report, insights, and many more debugging information all at one place!
+
+2026-12-26 19:39:48 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/713d99cf08917dfc574db4b39c923b7fb7bc66e1
+2026-12-26 19:39:49 - [32minfo[39m: SDK run ended for id: 5e92acec-1cd8-402d-a8a4-b54fc64057cc, testhub id: njna1h95siixlimsmo2tfr4ljcsuclkmqadu6ovi
+2026-12-26 19:39:51 - [32minfo[39m: Local binary stopped
+2026-12-26 19:39:51 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-12-26 19:39:51 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-12-26 19:51:33 - [32minfo[39m: Reading configs from c:\Users\aman\OneDrive\Desktop\Zerodha Clone\Tests\browserstack.yml
+2026-12-26 19:51:33 - [32minfo[39m: Log Directory has been set to c:\Users\aman\OneDrive\Desktop\Zerodha Clone\Tests\log
+2026-12-26 19:51:33 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe c:\Users\aman\OneDrive\Desktop\Zerodha Clone\Tests\node_modules\browserstack-node-sdk\src\bin\runner.js jest specs/Signup.test.js
+2026-12-26 19:51:33 - [32minfo[39m: SDK run started with id: 33a302d1-ac9a-45f1-ac11-fe8ae6981ece
+2026-12-26 19:51:33 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-12-26 19:51:41 - [32minfo[39m: Local binary started successfully
+2026-12-26 19:51:41 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-12-26 19:51:43 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-12-26 19:51:43 - [32minfo[39m: Testhub started with id: 3gmfte8i1og58sein3xpm2j0238we6atr5xtlxbe
+2026-12-26 19:51:43 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-12-26 19:51:43 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-12-26 19:51:47 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-12-26 19:52:07 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-12-26 19:52:07 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-12-26 19:52:07 - [32minfo[39m: Visit https://automation.browserstack.com/builds/3gmfte8i1og58sein3xpm2j0238we6atr5xtlxbe to view build report, insights, and many more debugging information all at one place!
+
+2026-12-26 19:52:09 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/82f7b8a0f7d90b3713a5a4e717365c2464b769d9
+2026-12-26 19:52:09 - [32minfo[39m: SDK run ended for id: 33a302d1-ac9a-45f1-ac11-fe8ae6981ece, testhub id: 3gmfte8i1og58sein3xpm2j0238we6atr5xtlxbe
+2026-12-26 19:52:12 - [32minfo[39m: Local binary stopped
+2026-12-26 19:52:12 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-12-26 19:52:12 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.

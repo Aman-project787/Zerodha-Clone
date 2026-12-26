@@ -1,0 +1,22 @@
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+
+projectName: Zerodha Clone
+buildName: jest-browserstack-build
+buildIdentifier: '#${BUILD_NUMBER}'
+
+platforms:
+  - os: Windows
+    osVersion: 11
+    browserName: chrome
+    browserVersion: latest
+
+parallelsPerPlatform: 1
+
+# Needed because the app under test runs on localhost
+browserstackLocal: true
+
+# Turns on the in-editor test report
+testObservability: true
+
+framework: jest
